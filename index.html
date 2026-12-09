@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>OOM W3 — temporary visual review</title>
+<style>
+  body { margin:0; background:#F3F0E9; color:#202321;
+         font:15px/1.6 Inter, -apple-system, system-ui, sans-serif; }
+  main { max-width:1080px; margin:0 auto; padding:40px 24px 80px; }
+  h1 { font:400 34px/1.15 "Cormorant Garamond", Georgia, serif; margin:0 0 6px; }
+  h2 { font-size:15px; letter-spacing:.02em; margin:44px 0 10px; }
+  .meta { color:#5C5D57; font-size:13px; }
+  table { border-collapse:collapse; width:100%; font-size:13px; margin-top:10px; }
+  th, td { text-align:left; padding:7px 10px; border-bottom:1px solid #D8D4CB; vertical-align:top; }
+  code { font-size:12px; word-break:break-all; }
+  img, video { max-width:390px; width:100%; height:auto; display:block; border:1px solid #D8D4CB; background:#fff; }
+  .frames { display:flex; gap:12px; flex-wrap:wrap; }
+  .frames figure { margin:0; width:190px; }
+  .frames figcaption { font-size:11px; color:#5C5D57; margin-top:4px; }
+  .note { background:#E9E5DC; border-left:3px solid #8F7752; padding:12px 16px; font-size:13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>OOM W3 — temporary visual review</h1>
+  <p class="meta">Read-only. Serves only the files in this directory. No upload, no listing, no other paths.</p>
+
+  <p class="note">This is a review channel, not a published page. The candidate is a local WordPress prototype; the
+  production site is untouched. Photograph is candidate #1 (CC0, Khürt Williams) used as a technical candidate only.</p>
+
+  <h2>Evidence index</h2>
+  <table>
+    <tr><th>ID</th><th>File</th><th>CSS viewport</th><th>Dimensions / bytes</th><th>SHA-256</th><th>Status</th></tr>
+    <tr>
+      <td>E-390-STILL-01</td>
+      <td><a href="media/E-390-STILL-01.png">E-390-STILL-01.png</a></td>
+      <td>390 × 844 @2x</td>
+      <td>780 × 1688 · 448,504</td>
+      <td><code>ba8ec9215a59967070c01e33c99a69ac43ed2821e25a6adc8003f67857022456</code></td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>E-390-MOTION-01</td>
+      <td><a href="media/E-390-MOTION-01.mp4">E-390-MOTION-01.mp4</a></td>
+      <td>390 × 844 @2x</td>
+      <td>840 × 1760 · 188,976 · 30 fps</td>
+      <td><code>10ea22ddbc211f73b47c58f34115a858ab078987d9c2b03d41a691ab057fd6cb</code></td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>E-390-FRAME-0</td>
+      <td><a href="media/frame-0s.png">frame-0s.png</a></td>
+      <td>390 × 844</td>
+      <td>840 × 1760 · 833,191</td>
+      <td><code>1941d9048be286de4a81324938b546ee86567fe1550c53ef159d41d3531fadfd</code></td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>E-390-FRAME-150</td>
+      <td><a href="media/frame-0_15s.png">frame-0_15s.png</a></td>
+      <td>390 × 844</td>
+      <td>840 × 1760 · 834,903</td>
+      <td><code>183b8093387c037e411d700ca5bba95bf75df8087b2a353d97177d83d699d284</code></td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>E-390-FRAME-350</td>
+      <td><a href="media/frame-0_35s.png">frame-0_35s.png</a></td>
+      <td>390 × 844</td>
+      <td>840 × 1760 · 835,069</td>
+      <td><code>1fec8895a81d7abcd8a412f0470ab1efcec1b3050096dc3a9f3d4a6c1745c987</code></td>
+      <td>PASS</td>
+    </tr>
+    <tr>
+      <td>E-390-FRAME-700</td>
+      <td><a href="media/frame-0_70s.png">frame-0_70s.png</a></td>
+      <td>390 × 844</td>
+      <td>840 × 1760 · 835,161</td>
+      <td><code>ae24af8365745dc77877ecf909cba0f8244864e531aec63781372fb82262f84a</code></td>
+      <td>PASS</td>
+    </tr>
+  </table>
+  <p class="meta">Branch <code>feat/w3-review-shell</code> · commit <code>622d320611e8af2d66578766cd4354231a7e51f1</code>
+  (recording made at <code>930c1b6</code>; only fail-closed routing changed since, CSS hash <code>a31e3e6169</code> unchanged).
+  Captured 2026-12-09 00:46 PST (UTC−08:00). Local WordPress 7.1.5, PHP 8.3.37.</p>
+
+  <h2>E-390-STILL-01 · 390 px layout</h2>
+  <img src="media/E-390-STILL-01.png" alt="W3 review page at 390 CSS px">
+
+  <h2>E-390-MOTION-01 · hero entrance</h2>
+  <video src="media/E-390-MOTION-01.mp4" controls playsinline preload="metadata"></video>
+
+  <h2>Entrance key frames</h2>
+  <div class="frames">
+    <figure><img src="media/frame-0s.png" alt="t=0"><figcaption>t = 0 ms</figcaption></figure>
+    <figure><img src="media/frame-0_15s.png" alt="t=150"><figcaption>t = 150 ms</figcaption></figure>
+    <figure><img src="media/frame-0_35s.png" alt="t=350"><figcaption>t = 350 ms</figcaption></figure>
+    <figure><img src="media/frame-0_70s.png" alt="t=700"><figcaption>t = 700 ms</figcaption></figure>
+  </div>
+</main>
+</body>
+</html>
